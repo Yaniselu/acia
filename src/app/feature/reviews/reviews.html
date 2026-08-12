@@ -1,0 +1,38 @@
+ <h2 class="title">Lasă un review</h2>
+<form [formGroup]="reviewForm" (ngSubmit)="submitReview()">
+  <input class="box" formControlName="name" placeholder="Nume" />
+  <input class="box" formControlName="email" placeholder="Email" type="email" />
+  <select class="box" formControlName="rating">
+    <option value="" disabled selected>Alege rating</option>
+    <option *ngFor="let r of [1,2,3,4,5]" [value]="r">{{ r }} ⭐</option>
+  </select>
+  <textarea class="box" formControlName="comment" placeholder="Comentariu"></textarea>
+  <button class="box" type="submit" [disabled]="reviewForm.invalid">Trimite</button>
+</form>
+
+<hr />
+
+  <h2 class="title">Recenzii</h2>
+<div *ngFor="let review of reviews" class="review-card">
+  <strong>{{ review.name }}</strong>
+  <div class="stars">
+    <ng-container *ngFor="let star of [].constructor(5); let i = index">
+      <span [style.color]="i < review.rating ? '#ffc107' : '#ccc'">★</span>
+    </ng-container>
+  </div>
+  <p>{{ review.comment }}</p>
+</div>
+ 
+<div class="card-footer-wrapper">
+  <div class="card-footer">
+    <div class="card-body">
+      <div class="img-wrapper-footer">
+        <img src="assets/divertCityCraiova.png" alt="DivertCity">
+        <img src="assets/properPizzaPasta.png" alt="Propper Pizza Pasta">
+        <img src="assets/strike-sports.png" alt="strike-sports">
+        <img src="assets/eliturTrans.png" alt="eliturTrans">
+      </div> 
+      <p class="card-text">© All rights reserved</p>
+    </div>
+  </div>
+</div>

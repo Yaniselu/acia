@@ -1,0 +1,58 @@
+.program-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+
+.program {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.btn-style {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-footer-wrapper {
+  width: 100%;
+  max-height: none;
+  height: auto;
+}
+
+.card-footer {
+  background-color: #000000;
+  color: #EAE4D5;
+  padding: 20px;
+  text-align: center;
+}
+
+.img-wrapper-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem; /* spațiu între imagini */
+  flex-wrap: wrap; /* să se așeze frumos pe ecran mic */
+}
+
+.img-wrapper-footer img {
+  width: 150px;   /* sau cât vrei */
+  height: auto;   /* menține proporția imaginii */
+  object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+  .img-wrapper-footer img {
+    width: 100px;
+  }
+}

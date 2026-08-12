@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "academia-ion-andrei"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "academia-ion-andrei-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./connector"]

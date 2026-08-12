@@ -1,0 +1,158 @@
+/* Stiluri existente */
+.custom-card {
+  max-width: 300px;
+  width: 100%;
+  margin: 2rem auto;
+  background-color: #000000;
+  color: #EAE4D5;
+  box-shadow: 0 0 20px #000000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.custom-card .card-header {
+  background-color: #1a1a1a;
+  font-weight: bold;
+  text-align: center;
+  padding: 1rem;
+  font-size: 1.2rem;
+  color: #EAE4D5;
+}
+
+.custom-card .list-group-item {
+  background-color: #121212;
+  color: #EAE4D5;
+  border: none;
+  border-bottom: 1px solid #333;
+}
+
+.custom-card .list-group-item:last-child {
+  border-bottom: none;
+}
+
+.list-group-item {
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card-footer-wrapper {
+  width: 100%;
+  margin-top: auto;
+}
+
+.card-footer {
+  background-color: #000000;
+  color: #EAE4D5;
+  padding: 20px;
+  text-align: center;
+}
+
+.img-wrapper-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem;
+}
+
+.img-wrapper-footer img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 768px) {
+  .img-wrapper-footer img {
+    width: 100px;
+  }
+}
+
+/* Stiluri noi pentru modală, popover și formular */
+.modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: #EAE4D5;
+}
+
+.modal-content button {
+  margin: 10px;
+  background-color: #333;
+  color: #EAE4D5;
+}
+
+.phone-popover {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  color: #EAE4D5;
+  text-align: center;
+  z-index: 1001;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.phone-popover button {
+  margin: 10px;
+}
+
+.email-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  color: #EAE4D5;
+  z-index: 1001;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 8px;
+  background-color: #121212;
+  border: 1px solid #333;
+  color: #EAE4D5;
+  border-radius: 4px;
+}
+
+.email-form button {
+  margin: 5px;
+}

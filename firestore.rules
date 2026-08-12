@@ -1,0 +1,22 @@
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Reguli pentru colecția "reviews"
+    match /reviews/{reviewId} {
+      
+      // Permite oricui să citească recenziile
+      allow read: if true;
+      
+      // Permite doar adăugarea de recenzii noi (create)
+      allow create: if true;
+      
+      // Interzice modificarea sau ștergerea recenziilor existente
+      allow update, delete: if false;
+    }
+    
+    // Pentru alte colecții sau documente, interzice tot
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

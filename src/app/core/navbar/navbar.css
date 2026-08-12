@@ -1,0 +1,88 @@
+.custom-navbar {
+background-color: rgba(0, 0, 0, 0.95) !important;
+}
+
+
+/* Logo size normalized */
+.logo {
+height: 50px;
+width: auto;
+}
+
+.font {
+font-family: 'Bebas Neue', sans-serif;
+}
+
+/* Brand styling */
+.brand-title {
+color: #ffffff !important;
+font-size: 1.3rem;
+font-weight: 700;
+letter-spacing: 1px;
+cursor: pointer;
+white-space: nowrap;
+}
+
+
+.brand-title:hover { color: #a5a292 !important; }
+
+
+/* Center menu cleanly */
+.nav-middle {
+display: flex;
+gap: 2.5rem;
+}
+
+
+/* Nav links */
+.nav-link-custom {
+color: #ffffff !important;
+font-weight: 600 !important;
+letter-spacing: 0.5px;
+position: relative;
+cursor: pointer;
+}
+
+
+/* Underline animation */
+.nav-link-custom::after {
+content: "";
+position: absolute;
+left: 50%;
+bottom: -4px;
+width: 0;
+height: 2px;
+background-color: #ffffff;
+transition: all 0.3s ease;
+transform: translateX(-50%);
+}
+
+
+.nav-link-custom:hover::after { width: 100%; }
+
+
+.nav-link-custom:hover { color: #a5a292 !important; }
+
+
+/* INSCRIE-TE button */
+.btn-inscriere {
+background-color: #646361 !important;
+padding: 8px 16px;
+border-radius: 4px;
+font-weight: 700 !important;
+text-transform: uppercase;
+}
+
+
+.btn-inscriere:hover {
+background-color: #EAE4D5 !important;
+color: #000 !important;
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 992px) {
+.navbar-brand { text-align: center; }
+.nav-middle { flex-direction: column; gap: 1.5rem; }
+.btn-inscriere { width: 100%; text-align: center; }
+}
